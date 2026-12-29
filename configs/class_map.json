@@ -1,0 +1,10 @@
+{
+  "version": "v0.1",
+  "classes": [
+    {"id": 0, "name": "normal", "folder": "normal"},
+    {"id": 1, "name": "insufficient_solder", "folder": "insufficient_solder"},
+    {"id": 2, "name": "excessive_solder", "folder": "excessive_solder"},
+    {"id": 3, "name": "short", "folder": "short"},
+    {"id": 4, "name": "shifted_component", "folder": "shifted_component"}
+  ]
+}
