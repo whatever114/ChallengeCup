@@ -24,7 +24,11 @@
 - 跨目录修改必须提交 PR，由对应 owner 审核合并。
 - `团队共享/04-接口契约.md`、`团队共享/AGENTS.md` 不得擅自修改；确需变更时先提出变更说明，由 owner 更新并通知全体。
 - 不删除、不覆盖他人未提交的工作。
-- 不向 `main` 直接推送，使用分支 + PR/合并审核。
+- **禁止直接向 `main` 推送**：不得执行 `git push origin main`；只能推送自己的功能分支（A：`feat/a-*`，B：`feat/b-*`，C：`fix/c-*`）。
+- **只能通过 Pull Request 合并进 `main`**：成员只负责创建 PR，合并由仓库所有者审核后操作；不得自行合并 PR，不得绕过 PR 把改动合入 `main`。
+- **禁止改写已推送的提交历史**：不得对 `main` 或已推送的共享分支执行 `git push --force` / `--force-with-lease`、`git rebase`、`git commit --amend` 后强推。
+- 每次开工前先 `git checkout main && git pull`，再从最新 `main` 新建自己的功能分支；不允许在 `main` 上直接提交业务代码。
+- 如误将提交推到 `main` 或发生冲突，立即停止并通知仓库所有者，不得用 force push 掩盖。
 
 ## 3. 分支与提交
 
